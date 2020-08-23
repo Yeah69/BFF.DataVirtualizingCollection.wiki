@@ -1,5 +1,5 @@
   * [Home](https://github.com/Yeah69/BFF.DataVirtualizingCollection/wiki/Home)
-  * [Why use data virtualization?](https://github.com/Yeah69/BFF.DataVirtualizingCollection/wiki/Why-use-data-virtualization)
+  * [Why use data virtualization?](https://github.com/Yeah69/BFF.DataVirtualizingCollection/wiki/Why-use-data-virtualization%3F)
   * **Documentation**
     * [Context](https://github.com/Yeah69/BFF.DataVirtualizingCollection/wiki/Context)
     * [Two flavors of virtualization](https://github.com/Yeah69/BFF.DataVirtualizingCollection/wiki/Two-flavors-of-virtualization)
