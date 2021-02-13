@@ -10,7 +10,7 @@ I personally develop BFF.DataVirtualizingCollection for WPF. Technically it shou
 
 Nevertheless, this package is primarily developed for WPF. I will not go to great lengths to support exotic UI frameworks or controls.
 
-On the other hand I heard that UWP offers much better support for data virtualization thanks to the IItemsRangeInfo and ISelectionInfo interfaces. Unfortunately there was no opportunity to play around with UWP and these interfaces yet.
+On the other hand I heard that UWP offers much better support for data virtualization thanks to the `IItemsRangeInfo` and `ISelectionInfo` interfaces. Unfortunately there was no opportunity to play around with UWP and these interfaces yet.
 
 ### Backend
 
